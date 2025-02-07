@@ -56,7 +56,7 @@ test()
 setwd("..")
 
 git init
-git remote add origin https://github.com/ryuxiv-bot/R-Test-Project.git
+git remote add origin https://github.com/ryuxiv-bot/churnprob.git
 git add .
 echo "# Churn Predictor" > README.md
 git add README.md
